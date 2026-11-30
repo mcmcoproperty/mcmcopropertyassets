@@ -307,15 +307,15 @@ function applySignature(event, isFromChanged) {
       var linkAnchorStyle = 'display:block; border:none; text-decoration:none; line-height:1px; font-size:1px;';
 
       function linkTdStyle(h) {
-        return 'width:336px; min-width:336px; max-width:336px; height:' + h + 'px; padding:0; line-height:1px; font-size:1px;';
+        return 'width:336px; min-width:336px; max-width:336px; height:' + h + 'px; padding:0; background-color:#4f1113; line-height:1px; font-size:1px;';
       }
 
       function linkAddrStyle(h) {
-        return 'display:block; font-style:normal; margin:0; padding:0; width:336px; max-width:336px; height:' + h + 'px; max-height:' + h + 'px; overflow:hidden; line-height:1px; font-size:1px; white-space:nowrap;';
+        return 'display:block; font-style:normal; margin:0; padding:0; width:336px; max-width:336px; height:' + h + 'px; max-height:' + h + 'px; overflow:hidden; background-color:#4f1113; line-height:1px; font-size:1px; white-space:nowrap;';
       }
 
       function deadAddrStyle(w, h) {
-        return 'display:block; font-style:normal; margin:0; padding:0; width:' + w + 'px; max-width:' + w + 'px; height:' + h + 'px; max-height:' + h + 'px; overflow:hidden; line-height:1px; font-size:1px; pointer-events:none; cursor:default; -webkit-user-drag:none; user-select:none; -webkit-user-select:none;';
+        return 'display:block; font-style:normal; margin:0; padding:0; width:' + w + 'px; max-width:' + w + 'px; height:' + h + 'px; max-height:' + h + 'px; overflow:hidden; background-color:#4f1113; line-height:1px; font-size:1px; pointer-events:none; cursor:default; -webkit-user-drag:none; user-select:none; -webkit-user-select:none;';
       }
 
       var stripeImg =
@@ -323,11 +323,11 @@ function applySignature(event, isFromChanged) {
 
       // Inner table gives each left-column slice its own fixed-height TD (336 x 168 total)
       var leftStackHtml = [
-        '<table cellpadding="0" cellspacing="0" border="0" width="336" style="width:336px; min-width:336px; max-width:336px; border-collapse:collapse; mso-table-lspace:0pt; mso-table-rspace:0pt;">',
-        '  <tr><td width="336" height="84" align="left" valign="top" style="width:336px; min-width:336px; max-width:336px; height:84px; padding:0; line-height:1px; font-size:1px;"><address style="' + deadAddrStyle(336, 84) + '"><a name="sig-header" draggable="false" style="' + deadLinkStyle + '"><img src="' + srcMap['sig-header.png'] + '" width="336" height="84" border="0" align="top" alt="' + person.headerAlt + '" draggable="false" style="display:block; vertical-align:top; border:none; width:336px; min-width:336px; max-width:336px; height:84px; font-size:14px; line-height:20px; color:#4f1113; cursor:default; pointer-events:none; -webkit-user-drag:none; user-select:none; -webkit-user-select:none;"></a></address></td></tr>',
-        '  <tr><td width="336" height="24" align="left" valign="top" style="' + linkTdStyle(24) + '"><address style="' + linkAddrStyle(24) + '"><a href="' + person.phoneHref + '" style="' + linkAnchorStyle + '"><img src="' + srcMap['sig-phone.png'] + '" width="336" height="24" border="0" align="top" alt="' + person.phoneAlt + '" style="display:block; vertical-align:top; border:none; width:336px; min-width:336px; max-width:336px; height:24px; font-size:12px; line-height:18px; color:#4f1113;"></a></address></td></tr>',
-        '  <tr><td width="336" height="24" align="left" valign="top" style="' + linkTdStyle(24) + '"><address style="' + linkAddrStyle(24) + '"><a href="https://mcmanuscoproperty.com.au" style="' + linkAnchorStyle + '"><img src="' + srcMap['sig-web.png'] + '" width="336" height="24" border="0" align="top" alt="mcmanuscoproperty.com.au" style="display:block; vertical-align:top; border:none; width:336px; min-width:336px; max-width:336px; height:24px; font-size:12px; line-height:18px; color:#4f1113;"></a></address></td></tr>',
-        '  <tr><td width="336" height="36" align="left" valign="top" style="' + linkTdStyle(36) + '"><address style="' + linkAddrStyle(36) + '"><a href="https://maps.google.com/?q=48+Sailors+Bay+Road,+Northbridge+NSW+2063" style="' + linkAnchorStyle + '"><img src="' + srcMap['sig-address.png'] + '" width="336" height="36" border="0" align="top" alt="48 Sailors Bay Road, Northbridge NSW 2063" style="display:block; vertical-align:top; border:none; width:336px; min-width:336px; max-width:336px; height:36px; font-size:12px; line-height:18px; color:#4f1113;"></a></address></td></tr>',
+        '<table cellpadding="0" cellspacing="0" border="0" width="336" bgcolor="#4f1113" style="width:336px; min-width:336px; max-width:336px; border-collapse:collapse; mso-table-lspace:0pt; mso-table-rspace:0pt; background-color:#4f1113;">',
+        '  <tr><td width="336" height="84" align="left" valign="top" bgcolor="#4f1113" style="width:336px; min-width:336px; max-width:336px; height:84px; padding:0; background-color:#4f1113; line-height:1px; font-size:1px;"><address style="' + deadAddrStyle(336, 84) + '"><a name="sig-header" draggable="false" style="' + deadLinkStyle + '"><img src="' + srcMap['sig-header.png'] + '" width="336" height="84" border="0" align="top" alt="' + person.headerAlt + '" draggable="false" style="display:block; vertical-align:top; border:none; width:336px; min-width:336px; max-width:336px; height:84px; font-size:14px; line-height:20px; color:#4f1113; cursor:default; pointer-events:none; -webkit-user-drag:none; user-select:none; -webkit-user-select:none;"></a></address></td></tr>',
+        '  <tr><td width="336" height="24" align="left" valign="top" bgcolor="#4f1113" style="' + linkTdStyle(24) + '"><address style="' + linkAddrStyle(24) + '"><a href="' + person.phoneHref + '" style="' + linkAnchorStyle + '"><img src="' + srcMap['sig-phone.png'] + '" width="336" height="24" border="0" align="top" alt="' + person.phoneAlt + '" style="display:block; vertical-align:top; border:none; width:336px; min-width:336px; max-width:336px; height:24px; font-size:12px; line-height:18px; color:#4f1113;"></a></address></td></tr>',
+        '  <tr><td width="336" height="24" align="left" valign="top" bgcolor="#4f1113" style="' + linkTdStyle(24) + '"><address style="' + linkAddrStyle(24) + '"><a href="https://mcmanuscoproperty.com.au" style="' + linkAnchorStyle + '"><img src="' + srcMap['sig-web.png'] + '" width="336" height="24" border="0" align="top" alt="mcmanuscoproperty.com.au" style="display:block; vertical-align:top; border:none; width:336px; min-width:336px; max-width:336px; height:24px; font-size:12px; line-height:18px; color:#4f1113;"></a></address></td></tr>',
+        '  <tr><td width="336" height="36" align="left" valign="top" bgcolor="#4f1113" style="' + linkTdStyle(36) + '"><address style="' + linkAddrStyle(36) + '"><a href="https://maps.google.com/?q=48+Sailors+Bay+Road,+Northbridge+NSW+2063" style="' + linkAnchorStyle + '"><img src="' + srcMap['sig-address.png'] + '" width="336" height="36" border="0" align="top" alt="48 Sailors Bay Road, Northbridge NSW 2063" style="display:block; vertical-align:top; border:none; width:336px; min-width:336px; max-width:336px; height:36px; font-size:12px; line-height:18px; color:#4f1113;"></a></address></td></tr>',
         '</table>'
       ].join('');
 
@@ -336,27 +336,27 @@ function applySignature(event, isFromChanged) {
         '<div style="' + sigTextStyle + '"><br></div>',
         '<div style="' + sigTextStyle + '">Kind regards,</div>',
         '<div style="' + sigTextStyle + '"><br></div>',
-        '<table cellpadding="0" cellspacing="0" border="0" width="' + cardWidth + '" style="width:' + cardWidth + 'px; min-width:' + cardWidth + 'px; max-width:' + cardWidth + 'px; border-collapse:collapse; mso-table-lspace:0pt; mso-table-rspace:0pt; color:#4f1113; font-family:\'Century Gothic\', Helvetica, Arial, sans-serif; -webkit-text-size-adjust:100%;">',
+        '<table cellpadding="0" cellspacing="0" border="0" width="' + cardWidth + '" bgcolor="#4f1113" style="width:' + cardWidth + 'px; min-width:' + cardWidth + 'px; max-width:' + cardWidth + 'px; border-collapse:collapse; mso-table-lspace:0pt; mso-table-rspace:0pt; background-color:#4f1113; color:#4f1113; font-family:\'Century Gothic\', Helvetica, Arial, sans-serif; -webkit-text-size-adjust:100%;">',
         '  <tr>',
         // SECTION 1A: Fixed Left Padding Spacer (12 x 168)
-        '    <td width="12" height="168" align="left" valign="top" style="width:12px; min-width:12px; max-width:12px; height:168px; padding:0; line-height:1px; font-size:1px;">',
+        '    <td width="12" height="168" align="left" valign="top" bgcolor="#4f1113" style="width:12px; min-width:12px; max-width:12px; height:168px; padding:0; background-color:#4f1113; line-height:1px; font-size:1px;">',
         '      <address style="' + deadAddrStyle(12, 168) + '"><a name="sig-bg-left" draggable="false" style="' + deadLinkStyle + '"><img src="' + srcMap['sig-bg-left.png'] + '" width="12" height="168" border="0" align="top" alt="" draggable="false" style="display:block; vertical-align:top; border:none; width:12px; min-width:12px; max-width:12px; height:168px; cursor:default; pointer-events:none; -webkit-user-drag:none; user-select:none; -webkit-user-select:none;"></a></address>',
         '    </td>',
         // SECTION 1B: Fixed Left Info Stacked in an Inner Table (336 x 168 total)
-        '    <td width="336" height="168" align="left" valign="top" style="width:336px; min-width:336px; max-width:336px; height:168px; padding:0; line-height:1px; font-size:1px;">',
+        '    <td width="336" height="168" align="left" valign="top" bgcolor="#4f1113" style="width:336px; min-width:336px; max-width:336px; height:168px; padding:0; background-color:#4f1113; line-height:1px; font-size:1px;">',
                leftStackHtml,
         '    </td>',
         // SECTION 2: Fixed Middle Spacer (60 x 168)
-        '    <td width="60" height="168" align="left" valign="top" style="width:60px; min-width:60px; max-width:60px; height:168px; padding:0; line-height:1px; font-size:1px;">',
+        '    <td width="60" height="168" align="left" valign="top" bgcolor="#4f1113" style="width:60px; min-width:60px; max-width:60px; height:168px; padding:0; background-color:#4f1113; line-height:1px; font-size:1px;">',
         '      <address style="' + deadAddrStyle(60, 168) + '"><a name="sig-bg-mid" draggable="false" style="' + deadLinkStyle + '"><img src="' + srcMap['sig-bg-mid.png'] + '" width="60" height="168" border="0" align="top" alt="" draggable="false" style="display:block; vertical-align:top; border:none; width:60px; min-width:60px; max-width:60px; height:168px; cursor:default; pointer-events:none; -webkit-user-drag:none; user-select:none; -webkit-user-select:none;"></a></address>',
         '    </td>',
         // SECTION 3: Fixed Right Logo + Margin (264 x 168)
-        '    <td width="264" height="168" align="left" valign="top" style="width:264px; min-width:264px; max-width:264px; height:168px; padding:0; line-height:1px; font-size:1px;">',
-        '      <address style="display:block; font-style:normal; margin:0; padding:0; width:264px; max-width:264px; height:168px; max-height:168px; overflow:hidden; line-height:1px; font-size:1px; white-space:nowrap;"><a href="https://mcmanuscoproperty.com.au" style="' + linkAnchorStyle + '"><img src="' + srcMap['sig-logo.png'] + '" width="264" height="168" border="0" align="top" alt="McManus &amp; Co Property" style="display:block; vertical-align:top; border:none; width:264px; min-width:264px; max-width:264px; height:168px; font-size:14px; line-height:20px; color:#4f1113;"></a></address>',
+        '    <td width="264" height="168" align="left" valign="top" bgcolor="#4f1113" style="width:264px; min-width:264px; max-width:264px; height:168px; padding:0; background-color:#4f1113; line-height:1px; font-size:1px;">',
+        '      <address style="display:block; font-style:normal; margin:0; padding:0; width:264px; max-width:264px; height:168px; max-height:168px; overflow:hidden; background-color:#4f1113; line-height:1px; font-size:1px; white-space:nowrap;"><a href="https://mcmanuscoproperty.com.au" style="' + linkAnchorStyle + '"><img src="' + srcMap['sig-logo.png'] + '" width="264" height="168" border="0" align="top" alt="McManus &amp; Co Property" style="display:block; vertical-align:top; border:none; width:264px; min-width:264px; max-width:264px; height:168px; font-size:14px; line-height:20px; color:#4f1113;"></a></address>',
         '    </td>',
         '  </tr>',
         '  <tr>',
-        '    <td colspan="4" width="' + cardWidth + '" height="48" align="left" valign="top" style="width:' + cardWidth + 'px; min-width:' + cardWidth + 'px; max-width:' + cardWidth + 'px; height:48px; padding:0; line-height:1px; font-size:1px;">',
+        '    <td colspan="4" width="' + cardWidth + '" height="48" align="left" valign="top" bgcolor="#4f1113" style="width:' + cardWidth + 'px; min-width:' + cardWidth + 'px; max-width:' + cardWidth + 'px; height:48px; padding:0; background-color:#4f1113; line-height:1px; font-size:1px;">',
                stripeImg,
         '    </td>',
         '  </tr>',
