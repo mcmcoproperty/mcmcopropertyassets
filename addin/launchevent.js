@@ -9,8 +9,7 @@ var STAFF = {
     headerAlt: 'Louise Craighill - Chief Financial Officer',
     phoneHref: 'tel:+61422726186',
     phoneAlt: '+61 422 726 186'
-  }
-    /*
+  },
   'john@mcmanuscoproperty.com': {
     folder: 'staff/john/',
     headerAlt: 'John McManus - Director',
@@ -22,6 +21,12 @@ var STAFF = {
     headerAlt: 'Morgan McManus - Co-Founder',
     phoneHref: 'tel:+61424402806',
     phoneAlt: '+61 424 402 806'
+  },
+  'leighann@mcmanuscoproperty.com': {
+    folder: 'staff/leighann/',
+    headerAlt: 'Leigh-Ann McManus',
+    phoneHref: 'tel:+61425231148',
+    phoneAlt: '+61 425 231 148'
   },
   'matthew@mcmanuscoproperty.com': {
     folder: 'staff/matthew/',
@@ -53,7 +58,6 @@ var STAFF = {
     phoneHref: 'tel:+61288536255',
     phoneAlt: '+61 2 8853 6255'
   }
-  */
 };
 
 var SIG_FILE_NAMES = {
