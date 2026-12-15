@@ -57,6 +57,12 @@ var STAFF = {
     headerAlt: 'Accounts',
     phoneHref: 'tel:+61288536255',
     phoneAlt: '+61 2 8853 6255'
+  },
+  'test@mcmanuscoproperty.com': {
+    folder: 'staff/test/',
+    headerAlt: 'Test User - Subline',
+    phoneHref: 'tel:+61000000000',
+    phoneAlt: '+61 000 000 000'
   }
 };
 
